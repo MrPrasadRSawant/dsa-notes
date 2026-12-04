@@ -43,6 +43,7 @@ Big-O describes how cost grows with input size. List indexing takes O(1), while 
 | Name | Link | Status |
 | --- | --- | --- |
 | Two Sum | [Problem](https://leetcode.com/problems/two-sum/) | In progress (`PROBLEM_001_two_sum.py`) |
+| Valid Anagram | [Problem](https://leetcode.com/problems/valid-anagram/) | New (`PROBLEM_002_valid_anagram.py`) |
 
 ## Key takeaways
 
