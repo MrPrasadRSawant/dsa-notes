@@ -1,6 +1,6 @@
 # Daily To-Do
 
-Last updated: 2026-12-04T19:00:52+05:30
+Last updated: 2026-12-05T05:06:13+05:30
 
 ## Today's focus
 Topic: 001_arrays_hashing
@@ -19,6 +19,9 @@ Solve the pending problems below (no new problem was created today).
 
 ## Skipped new problem
 Highest-numbered problem (PROBLEM_003) is unsolved, so no new problem was created.
+
+## Run log (2026-12-05T05:06:13+05:30)
+- Re-checked: PROBLEM_002 and PROBLEM_003 are still placeholders (`pass`), so nothing to assist and no new problem. Finish them next.
 
 ## Decisions
 - Root index file is `Index.md` (capital I); treated as `index.md`.
