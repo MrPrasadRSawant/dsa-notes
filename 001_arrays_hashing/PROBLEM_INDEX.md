@@ -1,5 +1,5 @@
-| Filename | Problem | CreatedOn | AssistedOn |
+| Filename | CreatedOn | Solved | AssistedOn |
 | --- | --- | --- | --- |
-| PROBLEM_001_two_sum.py | Two Sum | 2026-12-04T00:00:00Z | 2026-12-04T13:17:43Z |
-| PROBLEM_002_valid_anagram.py | Valid Anagram | 2026-12-04T13:17:43Z | |
-| PROBLEM_003_contains_duplicate.py | Contains Duplicate | 2026-12-04T13:20:08Z | |
+| PROBLEM_001_two_sum.py | 2026-12-04T00:00:00+05:30 | Yes | 2026-12-04T18:47:43+05:30 |
+| PROBLEM_002_valid_anagram.py | 2026-12-04T18:47:43+05:30 | No | Not Assisted |
+| PROBLEM_003_contains_duplicate.py | 2026-12-04T18:50:08+05:30 | No | Not Assisted |
