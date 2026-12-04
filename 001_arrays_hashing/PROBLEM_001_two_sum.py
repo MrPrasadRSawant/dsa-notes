@@ -21,9 +21,12 @@ target = 9
 
 # ---------- Your solution ----------
 def two_sum(nums, target):
-    # TODO: write your solution here
-    pass
+    lookup = {}
+    for i, n in enumerate(nums):
+        if lookup.get(target - n, None) is not None:
+            return [lookup.get(target - n), i]
 
+        lookup[n] = i
 
 # ---------- Tests ----------
 if __name__ == "__main__":
