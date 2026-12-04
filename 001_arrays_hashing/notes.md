@@ -16,7 +16,17 @@ for x in nums:
     counts[x] = counts.get(x, 0) + 1
 ```
 
-For `[4, 2, 4]`, the count for 4 starts at zero and reaches two. In Two Sum, change what the dictionary remembers: store each earlier value’s index. With target 9, seeing 7 means looking up 2.
+Trace the dictionary after each value in `[4, 2, 4]`:
+
+| Value read | Counts after the update |
+| --- | --- |
+| `4` | `{4: 1}` |
+| `2` | `{4: 1, 2: 1}` |
+| `4` | `{4: 2, 2: 1}` |
+
+`counts.get(x, 0)` reads the previous count, using zero for a new key. The assignment writes the increased count back.
+
+In Two Sum, change what the dictionary remembers: store each earlier value’s index. With target 9, seeing 7 means looking up 2.
 
 ## Complexity (time/space)
 
