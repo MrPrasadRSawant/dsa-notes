@@ -64,3 +64,18 @@ Suggestions:
   3. Edge cases worth testing: negatives ([-3, 4, 3, 90], 0 -> [0, 2]),
      and duplicates ([3, 3], 6).
 """
+
+"""
+===== ASSIST REVIEW: 2026-12-10T05:10:09+05:30 =====
+Result: PASS (4/4 tests)
+Your approach: One pass with a dict value->index; for each n look up target - n, else store n.
+Time / Space: O(n) / O(n)
+Bugs / missed edge cases: none. The earlier suggestions are applied (return [] fallback, negatives test).
+  Minor: look_value = lookup.get(need, None) is computed before the "in" check; the "in" check already
+  guards it, so use [lookup[need], i] and drop the extra variable. Duplicates ([3, 3]) are covered.
+Better / optimal approach: This is optimal for unsorted input: O(n) time, O(n) space. Sort plus
+  two pointers is O(n log n) time with O(1) extra space, but it loses the original indices unless
+  you sort index pairs, so the hash map is preferred.
+Key takeaway: Use a dict for "have I seen the complement?" in O(1). Check before storing so an
+  element is never reused, and use "in" (not truthiness) because index 0 is falsy (notes.md).
+"""
