@@ -21,7 +21,14 @@ t = "nagaram"
 
 # ---------- Your solution ----------
 def is_anagram(s, t):
-    pass
+    if len(s) != len(t):
+        return False
+
+    if len(s) == 0 and len(t) == 0:
+        return True
+
+    
+    
 
 
 # ---------- Tests ----------
